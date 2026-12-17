@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<p>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Study Helper</title>
+<style>
+body{font-family:Arial;margin:0;background:#eef4ff;text-align:center}
+header{background:#2563eb;color:white;padding:25px}
+.box{background:white;margin:20px;padding:20px;border-radius:15px}
+input{width:90%;padding:12px;font-size:16px;border:1px solid #ccc;border-radius:8px}
+button{background:#2563eb;color:white;border:0;padding:12px 25px;margin-top:12px;border-radius:8px;font-size:16px}
+#answer{margin-top:15px;text-align:left;line-height:1.6}
+.card{background:white;margin:15px 20px;padding:18px;border-radius:15px}
+body{background:#eef4ff}
+header{border-radius:0 0 20px 20px}
+.box,.card{border-radius:16px;box-shadow:0 2px 8px #0002}
+input{border:2px solid #bfd4ff;border-radius:12px}
+button{border-radius:12px;padding:12px 24px;font-size:16px}
+#answer{background:#f0f7ff;padding:12px;border-radius:12px}</style>
+</head>
+<body>
+<header><h1>AI Study Helper</h1><p>Your Smart Friend for Studies</p></header>
+<div class="box">
+<h2>Ask Your Doubt</h2>
+<input id="q" placeholder="Type your question here...">
+<br><button onclick="ask()">Ask AI</button>
+<p id="answer"></p>
+</div>
+<div class="card"><h3>📝 Notes Maker</h3><p>Make short notes from any chapter.</p></div>
+<div class="card"><h3>❓ Quiz Generator</h3><p>Practice with fun quizzes.</p></div>
+<div class="card"><h3>📚 Homework Help</h3><p>Get help with your homework.</p></div>
+<script>
+function ask(){
+let q=document.getElementById("q").value.toLowerCase();
+let a="Sorry, I am still learning. Try asking about photosynthesis, gravity, water cycle, computer, atom or cell.";
+if(q.includes("photosynthesis"))a="<b>Photosynthesis:</b> It is the process by which green plants make their own food using sunlight, water and carbon dioxide. Oxygen is released in this process.";
+else if(q.includes("gravity"))a="<b>Gravity:</b> Gravity is the force that pulls objects towards the Earth. That is why things fall down, not up.";
+else if(q.includes("water cycle"))a="<b>Water Cycle:</b> Water evaporates from seas and rivers, forms clouds, falls as rain, and collects again. This cycle goes on and on.";
+else if(q.  includes("computer"))a="<b>Computer:</b>  A computer is an electronic machine that processes data.";
+ else if(q.includes("cpu")) a="CPU is the brain of the computer. It processes all instructions and calculations.";
+else if(q.includes("mouse")) a="A mouse is an input device. It is used to move the pointer and click on items on the screen.";
+else if(q.includes("keyboard")) a="A keyboard is an input device. It is used to type letters, numbers and symbols.";
+else if(q.includes("monitor")) a="A monitor is an output device. It displays text, pictures and videos on the screen.";
+else if(q.includes("printer")) a="A printer is an output device. It prints text and pictures on paper.";
+else if(q.includes("software")) a="Software is a set of programs and instructions that tell the computer what to do. Examples are MS Word and Google Chrome.";
+else if(q.includes("hardware")) a="Hardware means the physical parts of a computer that we can touch. Examples are the keyboard, mouse and monitor.";
+else if(q.includes("input")) a="Input devices are used to give data and instructions to the computer. Examples are the keyboard and mouse.";
+else if(q.includes("output")) a="Output devices show the result of processing. Examples are the monitor and printer.";
+else if(q.includes("ram")) a="RAM is the temporary memory of the computer. It stores data only while the computer is on."; document.getElementById("answer").innerHTML=a;
+}
+</script>
+</body>
+
